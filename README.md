@@ -95,6 +95,8 @@ app/src/main/java/com/devicespoof/module/
 - 需要 LSPosed 环境，不支持无 Root / 非 LSPosed 设备。
 - 部分应用会检测 Hook 或校验系统返回值，可能无法生效。
 - 不同 Android 版本与厂商 ROM 的系统接口存在差异，伪装效果以实际测试为准。
+- ## 来源
+- 项目地址：https://github.com/yarbtu/DeviceSpoof
 
 ---
 
