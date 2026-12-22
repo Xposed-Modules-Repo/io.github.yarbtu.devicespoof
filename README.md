@@ -1,5 +1,7 @@
 # 设备伪装（DeviceSpoof）2.0
 
+**语言 / Languages:** [简体中文](#设备伪装devicespoof20) | [English](#devicespoof-20-english)
+
 模块包名：`io.github.yarbtu.devicespoof` · 支持 Android 10+（API 29+）· LSPosed（libxposed API 101）
 
 [![Build Debug APK](https://github.com/yarbtu/DeviceSpoof/actions/workflows/build.yml/badge.svg)](https://github.com/yarbtu/DeviceSpoof/actions/workflows/build.yml)
@@ -97,6 +99,8 @@ app/src/main/java/com/devicespoof/module/
 ---
 
 # DeviceSpoof 2.0 (English)
+
+**Language:** [简体中文](#设备伪装devicespoof20) | [English](#devicespoof-20-english)
 
 Package: `io.github.yarbtu.devicespoof` · Android 10+ (API 29+) · LSPosed (libxposed API 101)
 
