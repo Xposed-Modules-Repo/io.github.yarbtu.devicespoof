@@ -9,6 +9,7 @@
 [![Build Debug APK](https://github.com/yarbtu/DeviceSpoof/actions/workflows/build.yml/badge.svg)](https://github.com/yarbtu/DeviceSpoof/actions/workflows/build.yml)
 
 一个面向 LSPosed 的设备伪装模块：按应用分别伪装设备型号、设备标识、网络信息、运营商和 GPS 定位信息。
+优化了一些小细节。
 
 > 仅用于学习研究与隐私保护，请在合法合规的前提下使用。
 
@@ -118,6 +119,7 @@ Package: `io.github.yarbtu.devicespoof` · Android 10+ (API 29+) · LSPosed (lib
 **Download APK:** [Latest release](https://github.com/Xposed-Modules-Repo/io.github.yarbtu.devicespoof/releases/latest)
 
 An LSPosed module for per-app device spoofing: device model, identifiers, network information, carrier and GPS location.
+Tweaked a few minor details.
 
 > For learning, research and privacy protection only. Use it legally and responsibly.
 
